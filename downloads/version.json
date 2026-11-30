@@ -1,5 +1,5 @@
 {
-    "notes":  "Version 1.0.5 — Compact NSX (Micrologic 2.3) : lecture des réglages (Ir, tr, Isd, tsd, Ii) et test de protection par injection opérationnel (long retard, court retard, instantané).",
-    "build":  "1.0.5",
-    "sha":  "7791eba9a92e172cd789076eb92f1c95b8654f19"
+    "notes":  "Version 1.0.6 — Compact NSX Micrologic 2.2/2.3 : courbe long retard catalogue (tr 16 s, tolérance 0/−20 %), calibres 100 à 630 A, chrono d'injection, signalement d'équipement et liste des équipements validés.",
+    "build":  "1.0.6",
+    "sha":  "429bdf4b847e67bccfaca4d8f5c7398452c82995"
 }
