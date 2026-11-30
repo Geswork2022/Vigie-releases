@@ -19,7 +19,7 @@ Application de test, de lecture et de configuration des déclencheurs **Schneide
 Application autonome : téléchargez le `.exe` et lancez-le. Aucun runtime requis.
 
 ### macOS
-1. Décompressez l'archive, puis double-cliquez **`Installer VIGIE.command`**.
+1. Décompressez l'archive, puis double-cliquez **`Installer VIGIE.command`** (s'il est refusé : clic droit → **Ouvrir** → **Ouvrir**). Détail dans **`LISEZ-MOI (macOS).txt`**, fourni dans l'archive.
 2. L'application n'étant **pas notarisée par Apple**, macOS peut la bloquer au 1ᵉʳ lancement.
    Ouvrez  → **Réglages Système** → **Confidentialité et sécurité** → **« Ouvrir quand même »** (une seule fois).
 3. Pour une **Micrologic X en USB direct** : `brew install libusb` (inutile avec la valise LV485500).
