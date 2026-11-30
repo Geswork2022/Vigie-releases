@@ -1,5 +1,5 @@
 {
-    "notes":  "Version 1.0.6 — Compact NSX Micrologic 2.2/2.3 : courbe long retard catalogue (tr 16 s, tolérance 0/−20 %), calibres 100 à 630 A, chrono d'injection, signalement d'équipement et liste des équipements validés.",
-    "build":  "1.0.6",
-    "sha":  "429bdf4b847e67bccfaca4d8f5c7398452c82995"
+    "notes":  "Version 1.0.7 — Compact NSX Micrologic 2.2/2.3 : long retard calculé en loi image thermique (tr 16 s à 6×Ir, tolérance 0/−20 %), conforme aux mesures sur disjoncteur.",
+    "build":  "1.0.7",
+    "sha":  "174ecbcde925c2c6cfcd984bc8a0cf03652b1593"
 }
