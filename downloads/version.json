@@ -1,5 +1,5 @@
 {
-    "notes":  "Version 1.0.3 — lecture complète des réglages NW/NT (instantané Ii, I²t court retard, seuils décimaux) et réglages manuels bornés par modèle.",
-    "build":  "1.0.3",
-    "sha":  "b4cd139f92c08bf66012c909eb6fe0a280913b38"
+    "notes":  "Version 1.0.5 — Compact NSX (Micrologic 2.3) : lecture des réglages (Ir, tr, Isd, tsd, Ii) et test de protection par injection opérationnel (long retard, court retard, instantané).",
+    "build":  "1.0.5",
+    "sha":  "7791eba9a92e172cd789076eb92f1c95b8654f19"
 }
