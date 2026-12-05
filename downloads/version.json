@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.0.10 — détection Compact NSX / MasterPacT NW-NT fiabilisée ; type de protection modifiable quand l'identification est incertaine.",
-    "build": "1.0.10",
-    "sha": "f40ec3e6475f674162160c857cf3db046fb0ba24"
+    "notes": "Version 1.0.11 — Micrologic non communicante : « Lancer » propose de se connecter à la valise et injecte par la prise test avec les réglages saisis à la main.",
+    "build": "1.0.11",
+    "sha": "3df7183e2d9f16539f613d5ee341bd0bffbc494c"
 }
