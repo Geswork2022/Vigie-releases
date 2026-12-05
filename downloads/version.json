@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.0.11 — Micrologic non communicante : « Lancer » propose de se connecter à la valise et injecte par la prise test avec les réglages saisis à la main.",
-    "build": "1.0.11",
-    "sha": "3df7183e2d9f16539f613d5ee341bd0bffbc494c"
+    "notes": "Version 1.0.12 — un essai refusé par le déclencheur s'affiche « Refusé » avec sa cause (plus de faux « non conforme ») ; référence affichée après un signalement.",
+    "build": "1.0.12",
+    "sha": "e5032c03f17df92f68b496639961d3f849f587a6"
 }
