@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.1.0 — les signalements faits sans réseau sont mis en attente et envoyés automatiquement dès que la connexion revient ; un essai refusé par le déclencheur s'affiche « Refusé » avec sa cause.",
-    "build": "1.1.0",
-    "sha": "394da7136c5a63b40a0b3987d91d077c081f8f06"
+    "notes": "Version 1.2.0 — onglet « Test de protection » sans défilement horizontal ; capture USB d'un test EcoStruxure pour l'administrateur.",
+    "build": "1.2.0",
+    "sha": "53ec32e18fada3ccb8a11c512c4f7a419723d7c8"
 }
