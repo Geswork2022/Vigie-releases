@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.0.12 — un essai refusé par le déclencheur s'affiche « Refusé » avec sa cause (plus de faux « non conforme ») ; référence affichée après un signalement.",
-    "build": "1.0.12",
-    "sha": "e5032c03f17df92f68b496639961d3f849f587a6"
+    "notes": "Version 1.1.0 — les signalements faits sans réseau sont mis en attente et envoyés automatiquement dès que la connexion revient ; un essai refusé par le déclencheur s'affiche « Refusé » avec sa cause.",
+    "build": "1.1.0",
+    "sha": "394da7136c5a63b40a0b3987d91d077c081f8f06"
 }
