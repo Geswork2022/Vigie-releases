@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.3.0 — prise en charge de nouvelles protections sans mise à jour (profils de protocole), relevé complet de l'appareil joint aux signalements, refus d'essai expliqués plus clairement.",
-    "build": "1.3.0",
-    "sha": "92afd83d8108edf53483f88a0de980e92972bad6"
+    "notes": "Version 1.4.0 — disjoncteurs Legrand DMX³ : relevé des réglages et de l'historique par USB, test de déclenchement, courbe et tolérances Legrand.",
+    "build": "1.4.0",
+    "sha": "35074bd06a19ae1efec32c8b1517b10a8c5e1fbb"
 }
