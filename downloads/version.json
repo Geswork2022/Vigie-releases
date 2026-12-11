@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.4.0 — disjoncteurs Legrand DMX³ : relevé des réglages et de l'historique par USB, test de déclenchement, courbe et tolérances Legrand.",
-    "build": "1.4.0",
-    "sha": "35074bd06a19ae1efec32c8b1517b10a8c5e1fbb"
+    "notes": "Version 1.4.1 — Legrand DMX³ : ampèremètre, liste des tests de l'unité et test libre expérimental (courant / phase).",
+    "build": "1.4.1",
+    "sha": "f57400ec482f0b4812729119fe9cec81a11cf5ec"
 }
