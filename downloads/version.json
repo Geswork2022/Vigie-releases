@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.5.0 — Compact NSX Micrologic 5/6/7 (A3), Micrologic sans communication (2.0, 3.0, 5.0…), essais protection terre (G) et différentielle (Vigi) avec gabarits dans les graphiques et le rapport, remontée automatique des essais sur matériel non validé.",
-    "build": "1.5.0",
-    "sha": "2d628232f2f303f272318d7f849014337a91acc0"
+    "notes": "Version 1.5.1 — Legrand DMX³ : nouveau menu « Legrand » (relevé, test de déclenchement) et essais de courbe point par point (L, S, I, G) réalisés par l'unité, sans injection, avec conformité calculée.",
+    "build": "1.5.1",
+    "sha": "c597c790bc3b0b25b08e28f6c2a7047995fab290"
 }
