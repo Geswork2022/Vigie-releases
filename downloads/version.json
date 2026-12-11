@@ -1,5 +1,5 @@
 {
-    "notes": "Version 1.4.1 — Legrand DMX³ : ampèremètre, liste des tests de l'unité et test libre expérimental (courant / phase).",
-    "build": "1.4.1",
-    "sha": "f57400ec482f0b4812729119fe9cec81a11cf5ec"
+    "notes": "Version 1.5.0 — Compact NSX Micrologic 5/6/7 (A3), Micrologic sans communication (2.0, 3.0, 5.0…), essais protection terre (G) et différentielle (Vigi) avec gabarits dans les graphiques et le rapport, remontée automatique des essais sur matériel non validé.",
+    "build": "1.5.0",
+    "sha": "2d628232f2f303f272318d7f849014337a91acc0"
 }
